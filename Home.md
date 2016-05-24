@@ -1,5 +1,3 @@
-https://github.com/wind-river-vxworks7/vxw-galileo2-mraa-app/blob/master/images/intel-galileo-gen2-adc.png
-
 # Galileo Gen2 MRAA Example
 
 ## Introduction
