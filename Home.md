@@ -22,9 +22,11 @@ This example illustrates how to use the Intel MRAA library to access the general
 
 ### Step 1: Setup the GPIO Pins
 
-We need to set up IO13 as an output.  IO13 on the Galileo Gen2 board is connected to the LED  near the USB host port.  This is done using the `mraa_gpio_init()` and `mraa_gpio_dir()` functions. 
+You must set IO13 as an output. IO13 on the Galileo Gen 2 board is connected to the LED near the USB host port. You can set this using the **mraa_gpio_init( )** and **mraa_gpio_dir( )** functions. 
 
-We will also setup a GPIO input to sense the state of a switch connected to D3 of the Grove Base Shield.  
+In addition, you must set a GPIO input to sense the state of a switch connected to D3 of the Grove base shield. 
+
+The example code is as follows: 
 
 ```
     mraa_gpio_context gpio, gpio_in = NULL;
@@ -68,9 +70,9 @@ We will also setup a GPIO input to sense the state of a switch connected to D3 o
         
 ```
 
-### Step 2-Setup the  Analog to Digital Converter
+### Step 2: Setup the Analog-to-Digital Converter
 
-The MRAA ADC interface is used to setup a Analog to Digital converter that will read the voltage of a potentiometer connected to A0 on the Grove Base Shield.  The code below will set this up:
+The MRAA ADC interface is used to setup an analog-to-digital converter that reads the voltage of a potentiometer connected to A0 on the Grove base shield. The example code is as follows:
 
 ``` cpp
     mraa_aio_context adc_a0;
@@ -84,9 +86,9 @@ The MRAA ADC interface is used to setup a Analog to Digital converter that will 
 
 ```
 
-### Step 3 - The blink loop
+### Step 3: Set the Blink Loop
 
-Finally we go into a loop which simply toggles the state of the IO13 GPIO output with a delay in between.  The delay is set by reading the potentiometer and scaling a 1 second delay to the value read.  The program checks the state of the switch connected to IO3. If it's pressed it will exit the loop. 
+Finally, the example enters a loop that simply toggles the state of the IO13 GPIO output with a delay in between. The delay is set by reading the potentiometer and scaling a 1 second delay to the value read on the potentiometer. The program checks the state of the switch connected to IO3. If the switch is pressed, the program exits the loop. 
 
 ``` cpp
      while (1) 
@@ -110,15 +112,11 @@ Finally we go into a loop which simply toggles the state of the IO13 GPIO output
         usleep((long)delay);
     }
 
-
 ```
 
-## Further Reading
+## Additional Information
 
-Most of the physical pins on the Galileo Gen2 Board can perform more than one function.  The GPIO device driver is used to "steer" signals through various multiplexers and level-shifters to accomplish this.  Here are some good references:
+Most of the physical pins on the Galileo Gen 2 board can perform more than one function. The GPIO device driver is used to "steer" signals through various multiplexers and level-shifters to accomplish this. For more information, see the following references:
 
-
-* [Emutex Labs Getting Started With Intel Galileo Gen 2](http://www.emutexlabs.com/component/content/article?id=203:getting-started-with-intel-galileo-gen-2) This is a great page that describes how to use the board from Arduino or Linux.  VxWorks-7 follows what it says about Linux.
-* [Galileo Gen2 Schematics](http://download.intel.com/support/galileo/sb/galileo_fabh_schem_120514.pdf) for those like "Luke" that "use the source".   
-
-
+* [Emutex Labs Getting Started With Intel Galileo Gen 2](http://www.emutexlabs.com/component/content/article?id=203:getting-started-with-intel-galileo-gen-2) This is a great page that describes how to use the board from Arduino or Linux. (Use the documentation for Linux as a guideline for VxWorks 7.)
+* [Galileo Gen2 Schematics](http://download.intel.com/support/galileo/sb/galileo_fabh_schem_120514.pdf) (If you're like "Luke" and you want to "use the source".) 
