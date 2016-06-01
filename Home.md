@@ -1,17 +1,13 @@
-# Galileo Gen2 MRAA Example
+# Galileo Gen 2 MRAA Example
 
-## Introduction
-
-This document describes an example program that shows how to use the Intel MRAA library to access General Purpose IO (GPIO) and the Analog to Digital Converter (ADC) on an Intel Galileo Gen2 board.  It will blink the LED on the Galileo Gen2 board at a rate determined by the setting of a potentiometer.
+This example illustrates how to use the Intel MRAA library to access the general purpose I/O (GPIO) and the analog-to-digital converter (ADC) on an Intel Galileo Gen 2 board. The program blinks the LED on the Galileo Gen 2 board at a rate determined by the setting of a potentiometer.
 
 ## Required Hardware
 
-In order to run this example you need:
-
-* Intel Galileo Gen2 board connected to the Helix Application Cloud.
-* A [Grove Base Shield](http://www.seeedstudio.com/depot/Grove-Base-Shield-p-754.html) plugged into the Galileo expansion connector
-* A [Grove Rotary Angle Sensor](http://www.seeedstudio.com/depot/Grove-Rotary-Angle-Sensor-p-770.html) plugged into the A0 connector of the Grove Adapter
-* A [Grove Button](http://www.seeedstudio.com/depot/Grove-Button-p-766.html) connected to input D3 of the Grove Base Shield (not shown)
+* an Intel Galileo Gen 2 board connected to the Helix App Cloud
+* a [Grove base shield](http://www.seeedstudio.com/depot/Grove-Base-Shield-p-754.html) plugged into the Galileo expansion connector
+* a [Grove rotary angle sensor](http://www.seeedstudio.com/depot/Grove-Rotary-Angle-Sensor-p-770.html) plugged into the A0 connector of the Grove adapter
+* a [Grove button](http://www.seeedstudio.com/depot/Grove-Button-p-766.html) connected to input D3 of the Grove base shield (not shown)
 
 Connect the supplied cable (not shown) between A0 and the potentiometer module.
 
