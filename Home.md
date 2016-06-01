@@ -9,15 +9,18 @@ This example illustrates how to use the Intel MRAA library to access the general
 * a [Grove rotary angle sensor](http://www.seeedstudio.com/depot/Grove-Rotary-Angle-Sensor-p-770.html) plugged into the A0 connector of the Grove adapter
 * a [Grove button](http://www.seeedstudio.com/depot/Grove-Button-p-766.html) connected to input D3 of the Grove base shield (not shown)
 
-Connect the supplied cable (not shown) between A0 and the potentiometer module.
+## Before You Begin
+
+* Connect the supplied cable (not shown) between A0 and the potentiometer module.
 
 ## Create the Project
 
-From the Helix App Cloud select __Create new project__. When the dialog box appears, enter a __Project name__, and select the _GalileoMRAA_ example from the drop-down of __Project templates__.
+1. From Helix App Cloud, select **Create new project**.
+2. When the dialog box appears, enter a project name, and select the **Galileo MRAA** example from the Project templates drop-down.
 
-## Example Walk Through
+## Procedure
 
-### Step 1 - Setup the GPIO Pins
+### Step 1: Setup the GPIO Pins
 
 We need to set up IO13 as an output.  IO13 on the Galileo Gen2 board is connected to the LED  near the USB host port.  This is done using the `mraa_gpio_init()` and `mraa_gpio_dir()` functions. 
 
